@@ -28,25 +28,3 @@ Python (pandas, matplotlib) for data generation and chart creation, and ReportLa
 
 ---
 
-## Interview Questions — Answers
-
-**1. What is the importance of data visualization?**
-It turns raw numbers into patterns a human can actually absorb quickly. Visualization speeds up decision-making, surfaces trends and outliers that are easy to miss in a spreadsheet, and makes it possible to communicate findings to non-technical stakeholders.
-
-**2. When do you use a pie chart vs bar chart?**
-A pie chart works only for showing part-to-whole relationships with a small number of categories (ideally 5 or fewer) where precise comparison isn't critical. A bar chart is better almost everywhere else — it's far easier to compare exact magnitudes across many categories, and it scales better as the number of categories grows.
-
-**3. How do you make visualizations more engaging?**
-Lead with the insight, not just the data — give each chart a title that states a finding rather than a generic label. Use color purposefully to highlight what matters instead of decorating everything. Cut unnecessary gridlines, 3D effects, and legends where they aren't needed, and keep one clear visual hierarchy per chart.
-
-**4. What is data storytelling?**
-It's the practice of combining data, visuals, and narrative to walk an audience through an insight the way a story has a beginning, middle, and end — context, finding, and so-what — rather than just dumping a set of charts and leaving the audience to interpret them.
-
-**5. How do you avoid misleading visualizations?**
-Always start bar chart y-axes at zero, keep scales consistent when comparing charts side by side, avoid 3D distortion, label axes clearly with units, and don't cherry-pick time windows that exaggerate a trend that doesn't hold over a longer period.
-
-**6. What are best practices in dashboard design?**
-Put the most important metric or KPI in the top-left where eyes land first, group related charts together, limit the color palette, avoid overcrowding a single screen, make filters/interactivity intuitive, and design for the audience's actual decision needs rather than showing every metric available.
-
-**7. What tools have you used for visualization?**
-For this task, Python (matplotlib) for chart creation and ReportLab for report assembly. Other common tools in this space include Tableau, Power BI, and Excel, each suited to different levels of interactivity and audience (Excel for quick analysis, Tableau/Power BI for shareable interactive dashboards).
